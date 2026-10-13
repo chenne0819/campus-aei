@@ -22,13 +22,13 @@ REPORT=HERE/'Workflow_Check_Results.json'
 SERVER_VERSION=None
 
 def write_report(status,error=None):
-    files=[HERE.parent/'01_schema.sql',Path(__file__).resolve(),
+    files=[HERE.parent/'database/01_schema.sql',Path(__file__).resolve(),
            *sorted(HERE.glob('*.sql'))]
     stamp=datetime.now(timezone.utc)
     report={'checked_on':stamp.date().isoformat(),'generated_at_utc':stamp.isoformat(),
             'status':status,'database_engine':'PostgreSQL','server_version':SERVER_VERSION,'passed':len(RESULTS),
             'results':RESULTS,'error':error,
-            'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files},
+            'sha256':{p.relative_to(HERE.parent).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in files},
             'scope':'Restricted LOGIN workflow API. Owner/admin fixtures are trusted setup.'}
     REPORT.write_text(json.dumps(report,indent=2),encoding='utf-8')
 
@@ -119,7 +119,7 @@ write_report('RUNNING')
 try:
     run(f'CREATE DATABASE {DB};',db='postgres');database_created=True
     SERVER_VERSION=scalar('SHOW server_version;')
-    run((HERE.parent/'01_schema.sql').read_text(encoding='utf-8'))
+    run((HERE.parent/'database/01_schema.sql').read_text(encoding='utf-8'))
     for role in ROLES.values():
         # token_urlsafe produces only SQL-literal-safe letters, digits, '-' and '_'.
         # Pass the generated password through stdin, never a command-line argument.

@@ -33,10 +33,15 @@ All bundled users, venues, food and payments are synthetic. This is an academic 
 | Visual assets | Locally bundled WebP illustrations and selected Tabler SVG icons |
 
 ```text
-Web browser ──> web_app.py ──> app.py ──> restricted PostgreSQL functions
-                                ↑                    │
-                               CLI             ten relational tables
+frontend/ (browser) ──> backend/web_app.py ──> backend/app.py
+                                                   │
+CLI (backend.app) ──────────────────────────────────┘
+                                                   │
+                                  PostgreSQL functions and tables
+                                          database/01_schema.sql
 ```
+
+The frontend contains static browser files. The backend serves them and handles API requests, while `database/` contains the PostgreSQL implementation. One Python process serves both the interface and API, so there is no separate frontend server or build step. Run the commands below from the repository root.
 
 Each application operation runs as a mapped PostgreSQL login. Identity comes from `session_user`, rather than a user ID supplied by the browser. Runtime logins execute the approved functions without direct table-write privileges. Write operations use `READ COMMITTED` transactions and row locks where stock, allowance or outcome totals must remain consistent.
 
@@ -103,16 +108,16 @@ If the server requires a password, configure your local libpq password file: `%A
 **Windows PowerShell**
 
 ```powershell
-.\.venv\Scripts\python.exe setup_demo.py --config demo_config.json
+.\.venv\Scripts\python.exe -m backend.setup_demo --config demo_config.json
 ```
 
 **macOS / Linux**
 
 ```sh
-.venv/bin/python setup_demo.py --config demo_config.json
+.venv/bin/python -m backend.setup_demo --config demo_config.json
 ```
 
-Setup creates a uniquely named database, installs `01_schema.sql`, loads `02_demo_data.sql`, and creates separate restricted logins with random passwords. Their connection details are stored in the private, Git-ignored `demo_config.json` file. Protect this file with your account's filesystem permissions.
+Setup creates a uniquely named database, installs `database/01_schema.sql`, loads `database/02_demo_data.sql`, and creates separate restricted logins with random passwords. Their connection details are stored in the private, Git-ignored `demo_config.json` file. Protect this file with your account's filesystem permissions.
 
 The installer refuses to overwrite a configuration or reuse an existing database. For another demonstration, use a new filename such as `demo_config_second.json`. Initial open offers expire about three hours after setup, so create a fresh demo before a later presentation. Existing databases are not reset or removed.
 
@@ -121,13 +126,13 @@ The installer refuses to overwrite a configuration or reuse an existing database
 **Windows PowerShell**
 
 ```powershell
-.\.venv\Scripts\python.exe web_app.py --config demo_config.json --port 8765
+.\.venv\Scripts\python.exe -m backend.web_app --config demo_config.json --port 8765
 ```
 
 **macOS / Linux**
 
 ```sh
-.venv/bin/python web_app.py --config demo_config.json --port 8765
+.venv/bin/python -m backend.web_app --config demo_config.json --port 8765
 ```
 
 Open **http://127.0.0.1:8765/**. Use this exact host rather than `localhost`, because request checks match the server's configured address. Choose another port with `--port` if necessary. Press `Ctrl+C` in the terminal to stop the server.
@@ -165,13 +170,13 @@ The provider workspace also supports publishing new offers and withdrawing open 
 The CLI uses the same config and database functions. On Windows:
 
 ```powershell
-.\.venv\Scripts\python.exe app.py --config demo_config.json --profile claimant menu
-.\.venv\Scripts\python.exe app.py --config demo_config.json --profile claimant browse
-.\.venv\Scripts\python.exe app.py --config demo_config.json --profile claimant reserve 1 1
-.\.venv\Scripts\python.exe app.py --config demo_config.json --profile claimant mine
+.\.venv\Scripts\python.exe -m backend.app --config demo_config.json --profile claimant menu
+.\.venv\Scripts\python.exe -m backend.app --config demo_config.json --profile claimant browse
+.\.venv\Scripts\python.exe -m backend.app --config demo_config.json --profile claimant reserve 1 1
+.\.venv\Scripts\python.exe -m backend.app --config demo_config.json --profile claimant mine
 ```
 
-On macOS/Linux, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`. In the interactive menu, use `quit` to leave. Run `app.py --help` or `app.py publish --help` for available arguments. Global options `--json` and `--compact` provide machine-readable output or shorter tables.
+On macOS/Linux, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`. In the interactive menu, use `quit` to leave. Run `python -m backend.app --help` or `python -m backend.app publish --help` for available arguments. Global options `--json` and `--compact` provide machine-readable output or shorter tables.
 
 The public operations are `browse`, `context`, `allowance`, `mine`, `publish`, `reserve`, `cancel`, `collect`, `close`, `withdraw`, `dispose` and `outcomes`.
 
@@ -208,7 +213,7 @@ The project's original ER model is presented in three views of the same database
 
 ![Original ER model: payments and batch dispositions](docs/database/ER_C_Outcomes.svg)
 
-Download the editable [ER model](docs/database/Campus_Surplus_ERD.drawio) or [relational model](docs/database/Relational_Model.drawio). The relational model is also available as rendered [page 1](docs/database/RM_1.svg) and [page 2](docs/database/RM_2.svg). The executable definition is [01_schema.sql](01_schema.sql).
+Download the editable [ER model](docs/database/Campus_Surplus_ERD.drawio) or [relational model](docs/database/Relational_Model.drawio). The relational model is also available as rendered [page 1](docs/database/RM_1.svg) and [page 2](docs/database/RM_2.svg). The executable definition is [database/01_schema.sql](database/01_schema.sql).
 
 ### Integrity and transaction rules
 
@@ -283,15 +288,24 @@ Generated `tests/*_Results.json` files are local evidence and are ignored by Git
 ```text
 campus-aei/
 ├── README.md
-├── 01_schema.sql          # Tables, constraints, permissions and SQL functions
-├── 02_demo_data.sql       # Synthetic interactive demo data
-├── setup_demo.py          # Creates a new database and private connection config
-├── app.py                 # Shared database operations and CLI
-├── web_app.py             # Loopback HTTP server
-├── requirements.txt
-├── package.json           # Optional frontend test dependencies
-├── web/                   # Interface, scripts, styles and local assets
+├── backend/
+│   ├── __init__.py
+│   ├── app.py             # Shared database operations and CLI
+│   ├── web_app.py         # Loopback HTTP server and API handlers
+│   └── setup_demo.py      # Fresh database and private connection config
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   ├── ui.js              # Page state, forms and HTTP calls
+│   ├── format.js
+│   ├── presentation.js
+│   └── assets/            # Local illustrations, icons and license notices
+├── database/
+│   ├── 01_schema.sql      # Tables, constraints, permissions and SQL functions
+│   └── 02_demo_data.sql   # Synthetic interactive demo data
 ├── tests/                 # Executable checks and synthetic fixtures
+├── requirements.txt       # Python dependencies
+├── package.json           # Optional frontend test dependencies
 └── docs/
     ├── database/          # Editable and rendered project models
     └── images/            # Application screenshot
@@ -307,7 +321,7 @@ Online checkout, refunds, delivery, partial collection and runtime account/catal
 
 ## Assets and acknowledgements
 
-Decorative food illustrations were generated for this project. They are not photographs of actual listed meals, providers or university venues. Their prompts and delivered-file hashes are recorded in [asset provenance](web/assets/provenance.json).
+Decorative food illustrations were generated for this project. They are not photographs of actual listed meals, providers or university venues. Their prompts and delivered-file hashes are recorded in [asset provenance](frontend/assets/provenance.json).
 
-Selected icons come from [Tabler Icons](https://github.com/tabler/tabler-icons), distributed under the MIT license. The [license notice](web/assets/TABLER-LICENSE.txt) and [icon provenance](web/assets/icons-provenance.json) are included. No external asset CDN is required at runtime.
+Selected icons come from [Tabler Icons](https://github.com/tabler/tabler-icons), distributed under the MIT license. The [license notice](frontend/assets/TABLER-LICENSE.txt) and [icon provenance](frontend/assets/icons-provenance.json) are included. No external asset CDN is required at runtime.
 

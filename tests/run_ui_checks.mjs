@@ -11,7 +11,7 @@ const require = createRequire(
 );
 const { JSDOM } = require("jsdom");
 
-const dom = new JSDOM(await readFile(resolve(root, "web/index.html"), "utf8"), {
+const dom = new JSDOM(await readFile(resolve(root, "frontend/index.html"), "utf8"), {
   url: "http://127.0.0.1:8766/",
   runScripts: "outside-only",
 });
@@ -174,7 +174,7 @@ async function load(path) {
   await mod.link((specifier) => load(resolve(dirname(path), specifier)));
   return mod;
 }
-const ui = await load(resolve(root, "web/ui.js"));
+const ui = await load(resolve(root, "frontend/ui.js"));
 await ui.evaluate();
 const settle = async () => {
   for (let i = 0; i < 200; i++) {
@@ -351,7 +351,7 @@ try {
     "no public AI caption remains",
     !d.body.textContent.includes("Original AI-generated illustration"),
   );
-  const format = modules.get(resolve(root, "web/format.js")).namespace;
+  const format = modules.get(resolve(root, "frontend/format.js")).namespace;
   check("decimal cents total is exact", format.total("0.10", 3) === "0.30");
   check(
     "large decimal avoids binary float multiplication",
@@ -373,11 +373,11 @@ try {
       Date.parse(window.end) < Date.parse(window.safe),
   );
   const files = [
-    "web/ui.js",
-    "web/format.js",
-    "web/presentation.js",
-    "web/index.html",
-    "web/style.css",
+    "frontend/ui.js",
+    "frontend/format.js",
+    "frontend/presentation.js",
+    "frontend/index.html",
+    "frontend/style.css",
     "tests/run_ui_checks.mjs",
   ];
   const sha256 = {};

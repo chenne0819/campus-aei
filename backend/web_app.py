@@ -1,6 +1,6 @@
 """Local teaching/demo UI over the existing restricted database API.
 
-Run: python web_app.py --config demo_config.json
+Run from the project root: python -m backend.web_app --config demo_config.json
 Profile switching is a local demonstration control, not production login.
 """
 import argparse
@@ -13,9 +13,9 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 import psycopg
-import app
+from . import app
 
-HERE = Path(__file__).resolve().parent
+FRONTEND_DIR = Path(__file__).resolve().parents[1] / 'frontend'
 READS = {'browse','mine','allowance','outcomes','context'}
 FIELDS = {
     'browse': (), 'mine': (), 'outcomes': (), 'context': (), 'allowance': ('day',),
@@ -124,11 +124,11 @@ class Handler(BaseHTTPRequestHandler):
         paths = {'/':('index.html','text/html'), '/style.css':('style.css','text/css'), '/ui.js':('ui.js','text/javascript'), '/format.js':('format.js','text/javascript'), '/presentation.js':('presentation.js','text/javascript')}
         assets = {'/assets/shared-table.webp':'image/webp','/assets/preparation.webp':'image/webp','/assets/collection.webp':'image/webp','/assets/icons.svg':'image/svg+xml'}
         if path in assets:
-            return self.send(200,(HERE/'web'/path.lstrip('/')).read_bytes(),assets[path])
+            return self.send(200,(FRONTEND_DIR/path.lstrip('/')).read_bytes(),assets[path])
         if path not in paths:
             return self.send(404, {'error':'Page not found.'})
         name, mime = paths[path]
-        self.send(200,(HERE/'web'/name).read_bytes(),mime+'; charset=utf-8')
+        self.send(200,(FRONTEND_DIR/name).read_bytes(),mime+'; charset=utf-8')
 
     def do_POST(self):
         tokens = self.headers.get_all('X-CSF-Token', [])
@@ -166,7 +166,7 @@ def main():
     args = parser.parse_args()
     config = json.loads(args.config.read_text(encoding='utf-8'))
     server = Server(args.port,config)
-    print('Campus Surplus Food: '+server.origin,flush=True)
+    print('Campus Aei: '+server.origin,flush=True)
     print('Local demonstration profiles only. Press Ctrl+C to stop.',flush=True)
     try:
         server.serve_forever()

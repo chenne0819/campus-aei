@@ -10,7 +10,7 @@ import threading
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from web_app import Server
+from backend.web_app import Server
 
 server = Server(0, {'profiles': {'claimant': {}}, 'connection': {}})
 threading.Thread(target=server.serve_forever, daemon=True).start()
@@ -81,7 +81,7 @@ try:
 finally:
     server.shutdown()
     server.server_close()
-    files = [ROOT/'web_app.py', Path(__file__)]
+    files = [ROOT/'backend/web_app.py', Path(__file__)]
     report = {'status': status, 'generated_at_utc': datetime.now(timezone.utc).isoformat(),
               'passed': len(results), 'scope': 'Loopback HTTP parsing, request origin and malformed input. Separate from role/workflow tests.',
               'results': results, 'sha256': {str(p.relative_to(ROOT)).replace('\\', '/'): hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}

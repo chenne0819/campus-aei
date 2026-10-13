@@ -15,7 +15,7 @@ from psycopg import sql
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from setup_demo import create_demo
+from backend.setup_demo import create_demo
 
 RESULTS=[]
 report=Path(__file__).with_name('CLI_Check_Results.json')
@@ -32,10 +32,14 @@ with tempfile.TemporaryDirectory(prefix='csf_cli_') as temp:
     config_path=Path(temp)/'connection.json'
     status='FAILED'; error=None
     try:
+        check('all documented Python module entry points start',all(
+            subprocess.run([sys.executable,'-m',module,'--help'],cwd=ROOT,
+                           capture_output=True,timeout=25).returncode == 0
+            for module in ('backend.app','backend.web_app','backend.setup_demo')))
         config=create_demo(config_path,admin_options=admin_options)
         def cli(profile,command,ok=True,expected=None,stdin=None):
-            result=subprocess.run([sys.executable,str(ROOT/'app.py'),'--config',str(config_path),'--profile',profile,'--json',*command],
-                                  input=stdin,text=True,encoding='utf-8',capture_output=True,timeout=25)
+            result=subprocess.run([sys.executable,'-m','backend.app','--config',str(config_path),'--profile',profile,'--json',*command],
+                                  cwd=ROOT,input=stdin,text=True,encoding='utf-8',capture_output=True,timeout=25)
             if ok: assert result.returncode==0,(command,result.stderr)
             else:
                 assert result.returncode!=0,(command,result.stdout)
@@ -125,8 +129,8 @@ with tempfile.TemporaryDirectory(prefix='csf_cli_') as temp:
             with psycopg.connect(**admin_options,autocommit=True) as admin:
                 admin.execute(sql.SQL('DROP DATABASE {}').format(sql.Identifier(config['connection']['dbname'])))
                 for profile in config['profiles'].values(): admin.execute(sql.SQL('DROP ROLE {}').format(sql.Identifier(profile['user'])))
-        files=[ROOT/'app.py',ROOT/'setup_demo.py',ROOT/'01_schema.sql',ROOT/'02_demo_data.sql',Path(__file__)]
+        files=[ROOT/'backend/app.py',ROOT/'backend/setup_demo.py',ROOT/'database/01_schema.sql',ROOT/'database/02_demo_data.sql',Path(__file__)]
         report.write_text(json.dumps({'status':status,'generated_at_utc':datetime.now(timezone.utc).isoformat(),
                           'passed':len(RESULTS),'results':RESULTS,'error':error,
-                          'sha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in files}},indent=2),encoding='utf-8')
+                          'sha256':{p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in files}},indent=2),encoding='utf-8')
 print(f'{len(RESULTS)} CLI integration checks PASS')

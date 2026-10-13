@@ -12,7 +12,8 @@ import uuid
 import psycopg
 from psycopg import sql
 
-HERE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
+DATABASE_DIR = ROOT / 'database'
 PEOPLE = {'claimant':1, 'second_claimant':2, 'cafe_member':10,
           'event_member':11, 'unit_member':12, 'suspended':13}
 
@@ -34,9 +35,9 @@ def create_demo(config_path, database=None, admin_options=None):
             db_options = dict(options, dbname=database)
             profiles = {}
             with psycopg.connect(**db_options, autocommit=True) as db:
-                db.execute((HERE/'01_schema.sql').read_text(encoding='utf-8'))
+                db.execute((DATABASE_DIR/'01_schema.sql').read_text(encoding='utf-8'))
                 with db.transaction():
-                    db.execute((HERE/'02_demo_data.sql').read_text(encoding='utf-8'))
+                    db.execute((DATABASE_DIR/'02_demo_data.sql').read_text(encoding='utf-8'))
                     for profile, user_id in PEOPLE.items():
                         role = tag+'_'+profile; password = secrets.token_urlsafe(24)
                         # SQL identifiers/literals are quoted, never string-interpolated.
@@ -63,7 +64,7 @@ def create_demo(config_path, database=None, admin_options=None):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config',type=Path,default=HERE/'demo_config.json')
+    parser.add_argument('--config',type=Path,default=ROOT/'demo_config.json')
     parser.add_argument('--database',help='Optional NEW database name')
     args=parser.parse_args()
     config=create_demo(args.config,args.database)

@@ -9,8 +9,8 @@ from psycopg import sql
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-from setup_demo import create_demo
-from web_app import Server
+from backend.setup_demo import create_demo
+from backend.web_app import Server
 
 results=[];config=None;server=None;status='FAIL';error=None
 def check(name, condition):
@@ -48,6 +48,14 @@ try:
         check('split frontend modules served',all(request(path)[0]==200 for path in ['/format.js','/presentation.js']))
         check('image provenance and license files are not public API',request('/assets/provenance.json')[0]==404 and request('/assets/TABLER-LICENSE.txt')[0]==404)
         check('asset traversal cannot read private config',request('/assets/../demo_config.json')[0]==404)
+        check('frontend entry files resolve from the project layout',all(
+            request(url)[1] == (ROOT/'frontend'/name).read_bytes()
+            for url, name in [('/', 'index.html'), ('/ui.js', 'ui.js'), ('/style.css', 'style.css')]))
+        check('backend and database source files stay outside the HTTP allowlist',all(
+            request(path)[0] == 404 for path in [
+                '/backend/app.py', '/backend/web_app.py', '/database/01_schema.sql',
+                '/database/02_demo_data.sql', '/assets/../../backend/app.py',
+                '/assets/../../database/01_schema.sql']))
         student=call('claimant','context')['rows'][0]['context']
         check('student has no provider capabilities or private workspace rows',student['can_claim'] and student['memberships']==[] and student['batches']==[] and student['pending']==[] and student['locations']==[])
         check('directory includes registered sources with no current offers',len(student['sources'])==4 and any(s['source_id']==3 for s in student['sources']))
@@ -153,7 +161,7 @@ finally:
         with psycopg.connect(dbname=os.environ.get('PGDATABASE','postgres'),autocommit=True) as admin:
             admin.execute(sql.SQL('DROP DATABASE {}').format(sql.Identifier(config['connection']['dbname'])))
             for profile in config['profiles'].values():admin.execute(sql.SQL('DROP ROLE {}').format(sql.Identifier(profile['user'])))
-    files=[ROOT/'01_schema.sql',ROOT/'app.py',ROOT/'web_app.py',Path(__file__),*sorted(p for p in (ROOT/'web').rglob('*') if p.is_file())]
+    files=[ROOT/'database/01_schema.sql',ROOT/'backend/app.py',ROOT/'backend/web_app.py',Path(__file__),*sorted(p for p in (ROOT/'frontend').rglob('*') if p.is_file())]
     report={'status':status,'generated_at_utc':datetime.now(timezone.utc).isoformat(),'passed':len(results),'results':results,'error':error,'sha256':{str(p.relative_to(ROOT)).replace('\\','/'):hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
     Path(__file__).with_name('Web_Check_Results.json').write_text(json.dumps(report,indent=2))
 print(json.dumps({'status':status,'passed':len(results)}))
