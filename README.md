@@ -192,26 +192,23 @@ The model has **10 tables and 13 foreign keys**. A provider owns food sources. E
 | `payment_record` | Exact amount and method for a paid collection | PK `payment_id`; unique FK `reservation_id`; FK `recorded_by` |
 | `batch_disposition` | Additional portions assigned a final destination | PK `disposition_id`; FKs `batch_id`, `recorded_by` |
 
-```mermaid
-erDiagram
-    user_account ||--o{ provider_membership : holds
-    provider ||--o{ provider_membership : authorises
-    provider ||--o{ food_source : owns
-    food_source ||--o{ food_batch : supplies
-    pickup_location ||--o{ food_batch : hosts
-    user_account ||--o{ reservation : makes
-    food_batch ||--o{ reservation : receives
-    reservation ||--o| pickup_record : has
-    user_account ||--o{ pickup_record : confirms
-    reservation ||--o| payment_record : has
-    user_account ||--o{ payment_record : records
-    food_batch ||--o{ batch_disposition : has
-    user_account ||--o{ batch_disposition : records
-```
+### Entity–relationship model
 
-The diagram shows structural cardinalities. State-dependent requirements, such as a collected paid reservation requiring a payment, are enforced through the transaction API.
+The project's original ER model is presented in three views of the same database.
 
-Detailed models are included as editable [ER diagrams](docs/database/Campus_Surplus_ERD.drawio) and a [relational model](docs/database/Relational_Model.drawio). Rendered views cover [supply](docs/database/ER_A_Supply.svg), [reservations](docs/database/ER_B_Reservations.svg), [outcomes](docs/database/ER_C_Outcomes.svg), and the [first](docs/database/RM_1.svg) and [second](docs/database/RM_2.svg) relational-model pages. The executable definition is [01_schema.sql](01_schema.sql).
+**Supply and provider membership**
+
+![Original ER model: providers, membership, food sources, batches and pickup locations](docs/database/ER_A_Supply.svg)
+
+**Reservations and collection**
+
+![Original ER model: reservations, users and pickup records](docs/database/ER_B_Reservations.svg)
+
+**Payments and food outcomes**
+
+![Original ER model: payments and batch dispositions](docs/database/ER_C_Outcomes.svg)
+
+Download the editable [ER model](docs/database/Campus_Surplus_ERD.drawio) or [relational model](docs/database/Relational_Model.drawio). The relational model is also available as rendered [page 1](docs/database/RM_1.svg) and [page 2](docs/database/RM_2.svg). The executable definition is [01_schema.sql](01_schema.sql).
 
 ### Integrity and transaction rules
 
