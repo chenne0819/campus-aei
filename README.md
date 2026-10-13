@@ -63,6 +63,8 @@ cd campus-aei
 
 Run the following commands from the repository root.
 
+If the repository is private, the owner must grant your GitHub account access before you can clone it. A repository link alone does not grant access.
+
 ### 2. Create a Python environment
 
 **Windows PowerShell**
@@ -176,7 +178,7 @@ The CLI uses the same config and database functions. On Windows:
 .\.venv\Scripts\python.exe -m backend.app --config demo_config.json --profile claimant mine
 ```
 
-On macOS/Linux, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`. In the interactive menu, use `quit` to leave. Run `python -m backend.app --help` or `python -m backend.app publish --help` for available arguments. Global options `--json` and `--compact` provide machine-readable output or shorter tables.
+On macOS/Linux, replace `.\.venv\Scripts\python.exe` with `.venv/bin/python`. In the interactive menu, use `quit` to leave. Run `.\.venv\Scripts\python.exe -m backend.app --help` or `.\.venv\Scripts\python.exe -m backend.app publish --help` on Windows for available arguments. Use the corresponding virtual-environment interpreter on macOS/Linux. Global options `--json` and `--compact` provide machine-readable output or shorter tables.
 
 The public operations are `browse`, `context`, `allowance`, `mine`, `publish`, `reserve`, `cancel`, `collect`, `close`, `withdraw`, `dispose` and `outcomes`.
 
