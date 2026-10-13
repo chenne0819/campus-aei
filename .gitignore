@@ -1,0 +1,44 @@
+# Python and local installations
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+
+# Local credentials and connection profiles
+.env
+.env.*
+!.env.example
+demo_config*.json
+*_config.json
+private*.json
+.pgpass
+pgpass.conf
+*.pem
+*.key
+
+# Generated test evidence and logs
+tests/*_Results.json
+*.log
+coverage/
+
+# Editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Coursework and internal working files do not belong in this repository
+final_submission/
+week9/
+tmp/
+output/
+task_plan.md
+findings.md
+progress.md
+docs/plans/
+*.docx
+*.pptx
+*.pdf
+*.zip

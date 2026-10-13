@@ -1,0 +1,14 @@
+{
+  "name": "campus-aei",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0"
+  },
+  "scripts": {
+    "test:ui": "node --experimental-vm-modules tests/run_ui_checks.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "29.1.1"
+  }
+}

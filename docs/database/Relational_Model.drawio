@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Relational model 1 - Supply and membership">
+    <mxGraphModel pageWidth="1800" pageHeight="1273">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="provider" value="provider&#10;provider_id  BIGINT [PK,NN]&#10;name  TEXT [NN]&#10;provider_kind  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="150" width="500" height="173" />
+        </mxCell>
+        <mxCell id="provider_membership" value="provider_membership&#10;provider_id  BIGINT [PK,FK,NN]&#10;user_id  BIGINT [PK,FK,NN]&#10;member_role  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="150" width="500" height="173" />
+        </mxCell>
+        <mxCell id="user_account" value="user_account&#10;user_id  BIGINT [PK,NN]&#10;email  TEXT [UQ,NN]&#10;display_name  TEXT [NN]&#10;can_claim  BOOLEAN [NN]&#10;account_status  TEXT [NN]&#10;login_name  NAME [UQ]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1250" y="150" width="500" height="266" />
+        </mxCell>
+        <mxCell id="food_source" value="food_source&#10;source_id  BIGINT [PK,NN]&#10;provider_id  BIGINT [FK,NN]&#10;source_kind  TEXT [NN]&#10;title  TEXT [NN]&#10;event_start  TIMESTAMPTZ&#10;event_end  TIMESTAMPTZ" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="570" width="500" height="266" />
+        </mxCell>
+        <mxCell id="food_batch" value="food_batch&#10;batch_id  BIGINT [PK,NN]&#10;source_id  BIGINT [FK,NN]&#10;location_id  BIGINT [FK,NN]&#10;title  TEXT [NN]&#10;total_portions  INTEGER [NN]&#10;unit_price  NUMERIC(10,2) [NN]&#10;reference_price  NUMERIC(10,2)&#10;published_at  TIMESTAMPTZ [NN]&#10;pickup_start  TIMESTAMPTZ [NN]&#10;pickup_end  TIMESTAMPTZ [NN]&#10;safe_until  TIMESTAMPTZ [NN]&#10;handling_notes  TEXT [NN]&#10;status  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="570" width="500" height="483" />
+        </mxCell>
+        <mxCell id="pickup_location" value="pickup_location&#10;location_id  BIGINT [PK,NN]&#10;building_name  TEXT [NN]&#10;room_or_spot  TEXT [NN]&#10;directions  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1250" y="680" width="500" height="204" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" source="provider_membership" target="provider" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="595" y="225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" edge="1" source="provider_membership" target="user_account" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1200" y="255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="" edge="1" source="food_source" target="provider" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="290" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="" edge="1" source="food_batch" target="food_source" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="600" y="655" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" value="" edge="1" source="food_batch" target="pickup_location" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1190" y="735" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Relational model 2 - Reservations and outcomes">
+    <mxGraphModel pageWidth="1800" pageHeight="1273">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="user_account" value="user_account&#10;user_id  BIGINT [PK,NN]&#10;email  TEXT [UQ,NN]&#10;display_name  TEXT [NN]&#10;can_claim  BOOLEAN [NN]&#10;account_status  TEXT [NN]&#10;login_name  NAME [UQ]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="150" width="500" height="266" />
+        </mxCell>
+        <mxCell id="reservation" value="reservation&#10;reservation_id  BIGINT [PK,NN]&#10;user_id  BIGINT [FK,NN]&#10;batch_id  BIGINT [FK,NN]&#10;quantity  INTEGER [NN]&#10;created_at  TIMESTAMPTZ [NN]&#10;status  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="150" width="500" height="266" />
+        </mxCell>
+        <mxCell id="food_batch" value="food_batch&#10;batch_id  BIGINT [PK,NN]&#10;source_id  BIGINT [FK,NN]&#10;location_id  BIGINT [FK,NN]&#10;title  TEXT [NN]&#10;total_portions  INTEGER [NN]&#10;unit_price  NUMERIC(10,2) [NN]&#10;reference_price  NUMERIC(10,2)&#10;published_at  TIMESTAMPTZ [NN]&#10;pickup_start  TIMESTAMPTZ [NN]&#10;pickup_end  TIMESTAMPTZ [NN]&#10;safe_until  TIMESTAMPTZ [NN]&#10;handling_notes  TEXT [NN]&#10;status  TEXT [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1250" y="150" width="500" height="483" />
+        </mxCell>
+        <mxCell id="pickup_record" value="pickup_record&#10;reservation_id  BIGINT [PK,FK,NN]&#10;confirmed_by  BIGINT [FK,NN]&#10;collected_at  TIMESTAMPTZ [NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="650" width="500" height="173" />
+        </mxCell>
+        <mxCell id="payment_record" value="payment_record&#10;payment_id  BIGINT [PK,NN]&#10;reservation_id  BIGINT [FK,UQ,NN]&#10;amount_paid  NUMERIC(20,2) [NN]&#10;payment_method  TEXT [NN]&#10;paid_at  TIMESTAMPTZ [NN]&#10;recorded_by  BIGINT [FK,NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="730" width="500" height="266" />
+        </mxCell>
+        <mxCell id="batch_disposition" value="batch_disposition&#10;disposition_id  BIGINT [PK,NN]&#10;batch_id  BIGINT [FK,NN]&#10;quantity  INTEGER [NN]&#10;method  TEXT [NN]&#10;recorded_at  TIMESTAMPTZ [NN]&#10;recorded_by  BIGINT [FK,NN]" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=18;align=left;verticalAlign=top;spacing=14;strokeColor=#000000;fillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1250" y="800" width="500" height="266" />
+        </mxCell>
+        <mxCell id="edge2" value="" edge="1" source="reservation" target="user_account" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="590" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge3" value="" edge="1" source="reservation" target="food_batch" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1200" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge4" value="" edge="1" source="pickup_record" target="reservation" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="595" y="710" />
+              <mxPoint x="595" y="465" />
+              <mxPoint x="800" y="465" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge5" value="" edge="1" source="pickup_record" target="user_account" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="280" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge6" value="" edge="1" source="payment_record" target="reservation" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="900" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge7" value="" edge="1" source="payment_record" target="user_account" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="610" y="850" />
+              <mxPoint x="610" y="1100" />
+              <mxPoint x="25" y="1100" />
+              <mxPoint x="25" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge8" value="" edge="1" source="batch_disposition" target="food_batch" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1520" y="715" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge9" value="" edge="1" source="batch_disposition" target="user_account" parent="1" style="endArrow=open;strokeColor=#000000;fontFamily=Arial;fontSize=17;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1190" y="975" />
+              <mxPoint x="1190" y="1090" />
+              <mxPoint x="10" y="1090" />
+              <mxPoint x="10" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="460.0,155.0 515.0,155.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1370.0,155.0 1415.0,155.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="350,184 350,260" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="350,350 350,426" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="1260,184 1260,260" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1260,350 1260,426" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="281.85,426.0 161.38237736830644,374.73718185885383" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="281.85,484.0 161.38237736830644,535.2628181411462" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="426.85,426.0 564.0297629979056,374.23405169890356" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="426.85,484.0 564.0297629979056,535.7659483010964" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1184.6,426.0 1049.9488375635096,374.2110913705807" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1184.6,484.0 1049.9488375635096,535.7889086294193" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1332.5,426.0 1461.5361852565038,374.38552589739845" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1332.5,484.0 1461.5361852565038,535.6144741026015" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="805.0,929.0 805.0,998.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="350,484 350,680" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="1260,484 1260,680" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="350,770 350,900 695,900" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1260,770 1260,900 915,900" fill="none" stroke="#000000" stroke-width="2"/>
+<rect x="240.0" y="126.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="610" cy="155" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="1150.0" y="126.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1510" cy="155" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="240.0" y="426.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="1150.0" y="426.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="350,260.0 440.0,305 350,350.0 260.0,305" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="1260,260.0 1350.0,305 1260,350.0 1170.0,305" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="115" cy="355" rx="105.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="115" cy="555" rx="105.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="615" cy="355" rx="105.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="615" cy="555" rx="105.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1000" cy="355" rx="102.5" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1000" cy="555" rx="102.5" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1510" cy="355" rx="102.5" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1510" cy="555" rx="102.5" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="695.0" y="871.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="805" cy="1020" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon points="350,680.0 470.0,725 350,770.0 230.0,725" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="1260,680.0 1390.0,725 1260,770.0 1130.0,725" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon class="relationship-arrow" data-cardinality="0..1" points="350,260 345.0,242.0 355.0,242.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="350,350 357.0,368.0 343.0,368.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="1260,350 1267.0,368.0 1253.0,368.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="350,680 343.0,662.0 357.0,662.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="1260,680 1253.0,662.0 1267.0,662.0" fill="#000000"/>
+<text x="50" y="44" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-decoration="none" fill="#000000">View 3  Payments and remaining food disposition</text>
+<text x="50" y="77" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">One ER model in three views. Payments are for paid collections only. Disposition records remaining portions after closure or withdrawal.</text>
+<text x="350" y="162.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">Reservation</text>
+<text x="610" y="160.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">reservation_id</text>
+<text x="1260" y="162.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">FoodBatch</text>
+<text x="1510" y="160.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">batch_id</text>
+<text x="350" y="462.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">PaymentRecord</text>
+<text x="1260" y="462.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">BatchDisposition</text>
+<text x="350" y="311.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">Settles</text>
+<text x="1260" y="311.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">AccountsFor</text>
+<text x="400" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..1</text>
+<text x="400" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="1310" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="1310" y="402" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="115" y="360.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">payment_id</text>
+<text x="115" y="560.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">amount_paid</text>
+<text x="615" y="360.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">payment_method</text>
+<text x="615" y="560.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">paid_at</text>
+<text x="1000" y="360.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">disposition_id</text>
+<text x="1000" y="560.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">quantity</text>
+<text x="1510" y="360.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">method</text>
+<text x="1510" y="560.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">recorded_at</text>
+<text x="805" y="907.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">UserAccount</text>
+<text x="805" y="1025.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">user_id</text>
+<text x="350" y="731.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">PaymentRecordedBy</text>
+<text x="1260" y="731.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">DispositionRecordedBy</text>
+<text x="400" y="620" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="1310" y="620" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="625" y="882" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="985" y="882" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="50" y="1010" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D5/R10 payment_method: CASH or CARD.</text>
+<text x="1050" y="960" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D6/R12 method: DONATED_OTHER,</text>
+<text x="1050" y="985" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">COMPOSTED, DISPOSED or UNKNOWN.</text>
+<text x="50" y="1080" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R10 under the API: COLLECTED iff one pickup exists. Paid collection has payment = price x quantity. Free collection has no payment.</text>
+<text x="50" y="1103" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R11: OPEN -&gt; WITHDRAWN only before pickup_end. Cancel pending bookings and retain completed pickups/payments.</text>
+<text x="50" y="1126" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R9/R11: OPEN -&gt; CLOSED only at/after pickup_end. CLOSED and WITHDRAWN are terminal. Repeated transitions are rejected.</text>
+<text x="50" y="1149" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R12: Record destinations only for CLOSED/WITHDRAWN batches without pending bookings. Collected + disposition portions &lt;= total.</text>
+<text x="50" y="1170" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="normal" text-decoration="none" fill="#000000">Campus Aei | Arrow: at most one | Thick line: mandatory | min..max: adjacent entity</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1273" viewBox="0 0 1800 1273"><rect width="100%" height="100%" fill="white"/><defs><marker id="head" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10" fill="white" stroke="black"/></marker></defs>
+<text x="50" y="50" font-family="Arial" font-size="30" font-weight="bold">Relational model 1 - Supply and membership</text>
+<text x="50" y="85" font-family="Arial" font-size="19" font-weight="normal">Foreign-key arrows point from the referencing table to the referenced table. PK = primary key, UQ = unique, NN = not null.</text>
+<rect x="50" y="150" width="500" height="173" fill="white" stroke="black" stroke-width="2"/><path d="M50,201 H550" stroke="black"/>
+<text x="66" y="184" font-family="Arial" font-size="24" font-weight="bold">provider</text>
+<text x="66" y="230" font-family="Arial" font-size="18" font-weight="normal">provider_id  BIGINT  [PK,NN]</text>
+<text x="66" y="261" font-family="Arial" font-size="18" font-weight="normal">name  TEXT  [NN]</text>
+<text x="66" y="292" font-family="Arial" font-size="18" font-weight="normal">provider_kind  TEXT  [NN]</text>
+<rect x="650" y="150" width="500" height="173" fill="white" stroke="black" stroke-width="2"/><path d="M650,201 H1150" stroke="black"/>
+<text x="666" y="184" font-family="Arial" font-size="24" font-weight="bold">provider_membership</text>
+<text x="666" y="230" font-family="Arial" font-size="18" font-weight="normal">provider_id  BIGINT  [PK,FK,NN]</text>
+<text x="666" y="261" font-family="Arial" font-size="18" font-weight="normal">user_id  BIGINT  [PK,FK,NN]</text>
+<text x="666" y="292" font-family="Arial" font-size="18" font-weight="normal">member_role  TEXT  [NN]</text>
+<rect x="1250" y="150" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M1250,201 H1750" stroke="black"/>
+<text x="1266" y="184" font-family="Arial" font-size="24" font-weight="bold">user_account</text>
+<text x="1266" y="230" font-family="Arial" font-size="18" font-weight="normal">user_id  BIGINT  [PK,NN]</text>
+<text x="1266" y="261" font-family="Arial" font-size="18" font-weight="normal">email  TEXT  [UQ,NN]</text>
+<text x="1266" y="292" font-family="Arial" font-size="18" font-weight="normal">display_name  TEXT  [NN]</text>
+<text x="1266" y="323" font-family="Arial" font-size="18" font-weight="normal">can_claim  BOOLEAN  [NN]</text>
+<text x="1266" y="354" font-family="Arial" font-size="18" font-weight="normal">account_status  TEXT  [NN]</text>
+<text x="1266" y="385" font-family="Arial" font-size="18" font-weight="normal">login_name  NAME  [UQ]</text>
+<rect x="50" y="570" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M50,621 H550" stroke="black"/>
+<text x="66" y="604" font-family="Arial" font-size="24" font-weight="bold">food_source</text>
+<text x="66" y="650" font-family="Arial" font-size="18" font-weight="normal">source_id  BIGINT  [PK,NN]</text>
+<text x="66" y="681" font-family="Arial" font-size="18" font-weight="normal">provider_id  BIGINT  [FK,NN]</text>
+<text x="66" y="712" font-family="Arial" font-size="18" font-weight="normal">source_kind  TEXT  [NN]</text>
+<text x="66" y="743" font-family="Arial" font-size="18" font-weight="normal">title  TEXT  [NN]</text>
+<text x="66" y="774" font-family="Arial" font-size="18" font-weight="normal">event_start  TIMESTAMPTZ</text>
+<text x="66" y="805" font-family="Arial" font-size="18" font-weight="normal">event_end  TIMESTAMPTZ</text>
+<rect x="650" y="570" width="500" height="483" fill="white" stroke="black" stroke-width="2"/><path d="M650,621 H1150" stroke="black"/>
+<text x="666" y="604" font-family="Arial" font-size="24" font-weight="bold">food_batch</text>
+<text x="666" y="650" font-family="Arial" font-size="18" font-weight="normal">batch_id  BIGINT  [PK,NN]</text>
+<text x="666" y="681" font-family="Arial" font-size="18" font-weight="normal">source_id  BIGINT  [FK,NN]</text>
+<text x="666" y="712" font-family="Arial" font-size="18" font-weight="normal">location_id  BIGINT  [FK,NN]</text>
+<text x="666" y="743" font-family="Arial" font-size="18" font-weight="normal">title  TEXT  [NN]</text>
+<text x="666" y="774" font-family="Arial" font-size="18" font-weight="normal">total_portions  INTEGER  [NN]</text>
+<text x="666" y="805" font-family="Arial" font-size="18" font-weight="normal">unit_price  NUMERIC(10,2)  [NN]</text>
+<text x="666" y="836" font-family="Arial" font-size="18" font-weight="normal">reference_price  NUMERIC(10,2)</text>
+<text x="666" y="867" font-family="Arial" font-size="18" font-weight="normal">published_at  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="898" font-family="Arial" font-size="18" font-weight="normal">pickup_start  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="929" font-family="Arial" font-size="18" font-weight="normal">pickup_end  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="960" font-family="Arial" font-size="18" font-weight="normal">safe_until  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="991" font-family="Arial" font-size="18" font-weight="normal">handling_notes  TEXT  [NN]</text>
+<text x="666" y="1022" font-family="Arial" font-size="18" font-weight="normal">status  TEXT  [NN]</text>
+<rect x="1250" y="680" width="500" height="204" fill="white" stroke="black" stroke-width="2"/><path d="M1250,731 H1750" stroke="black"/>
+<text x="1266" y="714" font-family="Arial" font-size="24" font-weight="bold">pickup_location</text>
+<text x="1266" y="760" font-family="Arial" font-size="18" font-weight="normal">location_id  BIGINT  [PK,NN]</text>
+<text x="1266" y="791" font-family="Arial" font-size="18" font-weight="normal">building_name  TEXT  [NN]</text>
+<text x="1266" y="822" font-family="Arial" font-size="18" font-weight="normal">room_or_spot  TEXT  [NN]</text>
+<text x="1266" y="853" font-family="Arial" font-size="18" font-weight="normal">directions  TEXT  [NN]</text>
+<polyline points="650,225 595,225 550,225" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="1150,255 1200,255 1250,255" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="290,570 290,440 290,323" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="650,655 600,655 550,655" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="1150,735 1190,735 1250,735" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<text x="50" y="1135" font-family="Arial" font-size="19" font-weight="normal">provider_membership PK = (provider_id, user_id). MANAGER and STAFF carry equal workflow permissions.</text>
+<text x="50" y="1165" font-family="Arial" font-size="19" font-weight="normal">user_account.email is a NOT NULL alternate key. login_name is UNIQUE but nullable, so it is not a classical candidate key.</text>
+<text x="50" y="1195" font-family="Arial" font-size="19" font-weight="normal">EVENT requires non-null ordered event times. OUTLET requires both event times to be NULL.</text>
+<text x="50" y="1240" font-family="Arial" font-size="17" font-weight="normal">Campus Aei | Shared user_account and food_batch boxes are repeated views of the same relations.</text>
+</svg>

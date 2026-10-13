@@ -1,0 +1,22 @@
+{
+  "created_on": "2026-10-11",
+  "method": "Built-in image_gen tool. Original generation without reference images. Converted to WebP for delivery.",
+  "purpose": "Original decorative brand imagery. Provenance retained in project documentation; no food listing uses an illustrative image as its product photo.",
+  "assets": [
+    {
+      "asset": "shared-table.webp",
+      "sha256": "f755acc6c7fd02ff7f504401ddd8fe6d8a56a7d651fca082d9cf586752338c4b",
+      "prompt": "Create one original editorial food photograph for a university surplus food collection website. Landscape 3:2 composition. A close tactile still life on a warm light limestone cafe counter: two plain open kraft takeaway containers with simple appetising roasted seasonal vegetables and grain salad, a small crusty bread roll, folded natural linen napkin, a stainless serving spoon, a subtle hint of a reusable tote at edge. Natural side window light, quiet warm colours, realistic irregular food textures, genuine modest student cafe lunch rather than luxury fine dining. Shot slightly from above with generous breathing room. No text, no logos, no people, no recognisable university or restaurant, no watermark, no graphic frames, no lettering on packaging. This is a generic illustrative photo, not evidence of any actual menu or venue. Restrained professional food magazine photography. Do not copy any existing website imagery."
+    },
+    {
+      "asset": "preparation.webp",
+      "sha256": "b59d5b9fadf04cd345d947db8bf50605db9b440185d5c320e45b9faee4ac2e43",
+      "prompt": "Create an original editorial photograph for a campus surplus food service website. Wide 3:2 landscape composition. A calm generic cafe preparation counter, warm cream tile, olive green apron hanging neatly at the edge, freshly packed kraft takeaway containers with roasted vegetables and grain salad, a stack of paper bags and metal serving spoon, natural afternoon window light, authentic clean working environment with subtle imperfect textures. No people, no faces, no logos, no university identifiers, no text, no visible branding, no image borders, no collage. Muted olive, cream and natural food colours. The prepared food and paper bags cluster in the centre and right so a wide banner crop still works. Professional understated food photography, not glossy advertising. This is an illustrative brand image, not a photo of a real registered provider."
+    },
+    {
+      "asset": "collection.webp",
+      "sha256": "5baeaf63622f6ccade15f1dec5eeea738c7e6d1952a5a95d449b62c9d8988354",
+      "prompt": "Original editorial lifestyle still-life photograph for a campus food collection service. Landscape 3:2. A plain kraft takeaway bag with one subtle small blank paper tag, reusable natural canvas tote, green apple and a closed kraft food box resting together on a pale oak communal cafe table. Distant softly out of focus leafy courtyard and cream walls, soft natural daylight. Refined understated olive green and warm neutral palette, realistic tactile materials. Main objects central so a horizontal crop works. No people, no logos, no text, no lettering, no brand, no university identifiers, no recognisable place. No collage, no graphic overlays. Generic brand illustration about picking up a meal, not evidence of a real vendor or offer."
+    }
+  ]
+}

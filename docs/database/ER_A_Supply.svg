@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="230.0,275.0 200.0,275.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="450,275 680,275" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="860,275 1090,275" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="770.0,230.0 770.0,172.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="291.28,246.0 164.44498707190803,170.50296849518335" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="344.64,246.0 356.48241381445644,171.98491365964713" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="293.15384615384613,304.0 163.28565637527277,384.3945936724502" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="344.46153846153845,304.0 356.61753065414837,383.0139492519643" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="393.53846153846155,304.0 542.6545086394575,384.7711921797062" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1167.52,246.0 1083.8508109526078,171.2953669219713" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1223.2,246.0 1282.694478357451,171.63190205318628" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1280.8947368421052,304.0 1413.4516350567023,351.5203974731574" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1200,304 1200,410" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1200,500 1200,631" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="1245.2058823529412,631.0 1432.743293437877,510.69298156815444" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1309.7857142857142,631.0 1402.373645778028,606.5428105492001" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1310.0,672.4528301886793 1379.6522021055478,680.3379851440243" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1175.3939393939395,689.0 1078.316427560873,803.4127818032566" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1224.6060606060605,689.0 1321.683572439127,803.4127818032566" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="340.0,631.0 340.0,557.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="450,660 670,660" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="870,660 1090,660" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="340,689 340,780" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="340,870 340,966" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="269.7894736842105,966.0 156.45925230943774,919.1896911712895" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="230.0,1016.5217391304348 182.56791544847482,1025.801929586168" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="443.57142857142856,966.0 529.4535996523999,941.952992097328" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="450.0,1008.75 536.4010449804066,1019.5501306225508" fill="none" stroke="#000000" stroke-width="2"/>
+<rect x="230.0" y="246.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="1090.0" y="246.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="110" cy="275" rx="90.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon points="770,230.0 860.0,275 770,320.0 680.0,275" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="770" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="130" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="360" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="130" cy="405" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="360" cy="405" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="580" cy="405" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1060" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1300" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1465" cy="370" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="1090.0" y="631.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="1200,410.0 1290.0,455 1200,500.0 1110.0,455" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1465" cy="490" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1465" cy="590" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1465" cy="690" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1060" cy="825" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1340" cy="825" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="230.0" y="631.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="340" cy="535" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon points="770,615.0 870.0,660 770,705.0 670.0,660" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="230.0" y="966.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="340,780.0 435.0,825 340,870.0 245.0,825" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="110" cy="900" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="110" cy="1040" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="590" cy="925" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="620" cy="1030" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="1200,500 1207.0,518.0 1193.0,518.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="670,660 652.0,667.0 652.0,653.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="340,780 333.0,762.0 347.0,762.0" fill="#000000"/>
+<text x="50" y="44" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-decoration="none" fill="#000000">ER model - View 1</text>
+<text x="50" y="77" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">Accounts and food supply. Attributes appear once across three views. Repeated boxes refer to the same entity set.</text>
+<text x="340" y="282.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">UserAccount</text>
+<text x="1200" y="282.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">Provider</text>
+<text x="110" y="280.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">login_name</text>
+<text x="770" y="281.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">MemberOf</text>
+<text x="510" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="1030" y="258" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="770" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">member_role</text>
+<text x="130" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">user_id</text>
+<text x="360" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">email</text>
+<text x="130" y="410.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">display_name</text>
+<text x="360" y="410.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">can_claim</text>
+<text x="580" y="410.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">account_status</text>
+<text x="1060" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">provider_id</text>
+<text x="1300" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">name</text>
+<text x="1465" y="375.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">provider_kind</text>
+<text x="1200" y="667.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">FoodSource</text>
+<text x="1200" y="461.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">Manages</text>
+<text x="1240" y="363" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="1240" y="580" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="1465" y="495.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">source_id</text>
+<text x="1465" y="595.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">source_kind</text>
+<text x="1465" y="695.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">title</text>
+<text x="1060" y="830.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">event_start</text>
+<text x="1340" y="830.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">event_end</text>
+<text x="340" y="667.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">FoodBatch</text>
+<text x="340" y="540.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">batch_id</text>
+<text x="770" y="666.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">OriginatesFrom</text>
+<text x="510" y="643" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="1030" y="643" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="340" y="1002.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">PickupLocation</text>
+<text x="340" y="831.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">CollectedAt</text>
+<text x="390" y="750" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="390" y="930" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="110" y="905.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">location_id</text>
+<text x="110" y="1045.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">building_name</text>
+<text x="590" y="930.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">room_or_spot</text>
+<text x="620" y="1035.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">directions</text>
+<text x="50" y="470" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D1/R2: email contains non-whitespace text, is lowercase and unique. account_status: ACTIVE or SUSPENDED. can_claim: boolean.</text>
+<text x="940" y="887" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">R2: Only ACTIVE members of the source/batch provider may</text>
+<text x="940" y="910" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">publish, confirm collection, close, withdraw, dispose or view</text>
+<text x="940" y="933" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">its outcome report. Other providers are outside their scope.</text>
+<text x="940" y="1047" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D1: All three location fields require non-whitespace text.</text>
+<text x="940" y="970" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D2/R1 provider_kind: FOOD_BUSINESS,</text>
+<text x="940" y="993" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">STUDENT_ORGANISATION or UNIVERSITY_UNIT.</text>
+<text x="940" y="1020" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D1: Source titles and user/provider names require non-whitespace text.</text>
+<text x="50" y="1080" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R1: One provider per source and one source/location per batch. OUTLET has no event times. EVENT requires start &lt; end.</text>
+<text x="50" y="1103" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R2: ACTIVE eligible claimants read registered sources. Members read own-provider batches/collections. Own view/cancel survives eligibility revocation.</text>
+<text x="50" y="1126" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">D3/R2: member_role is MANAGER or STAFF. It records the organisational role. Both have identical prototype workflow permissions.</text>
+<text x="50" y="1149" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R5: Published batch source, quantity, price and time fields cannot be edited through the runtime API. Administrators remain trusted.</text>
+<text x="50" y="1170" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="normal" text-decoration="none" fill="#000000">Campus Aei | Arrow: at most one | Thick line: mandatory | min..max: adjacent entity</text>
+</svg>

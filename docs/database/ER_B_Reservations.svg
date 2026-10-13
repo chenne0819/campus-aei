@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1188" viewBox="0 0 1680 1188">
+<rect width="100%" height="100%" fill="white"/>
+<polyline points="480,350 680,350" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="860,350 1040,350" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="339.6190476190476,321.0 172.39789590221417,161.37980972484078" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="371.3809523809524,321.0 378.95244464562137,161.99866244195167" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="403.14285714285717,321.0 585.6940026490538,161.26774768207792" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="313.11538461538464,379.0 154.29017181117095,459.9697163315599" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="341.5576923076923,379.0 136.04103585411252,588.5463948154147" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="356.225,379.0 190.38734551952527,728.1319041694205" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="366.1698113207547,379.0 302.90430221163103,858.0102832547934" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="378.20754716981133,379.0 513.7869152254742,858.0471004633423" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="391.025,379.0 644.2701606843469,728.3036699094441" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="405.6923076923077,379.0 663.9601214502154,588.8425986783" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="441.38461538461536,379.0 642.9531888447763,460.8872329681904" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1115.925,321.0 939.9430789790157,171.22815232256656" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1150.0,321.0 1150.0,172.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1184.8,321.0 1364.5638945233266,171.19675456389453" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1260.0,332.20588235294116 1412.1191991921044,307.59836483657136" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1150.0,929.0 1150.0,988.0" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1080,379 1000,430 1000,580" fill="none" stroke="#000000" stroke-width="4"/>
+<polyline points="1000,670 1000,815 1080,871" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1220,379 1420,430 1420,580" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1420,670 1420,815 1220,871" fill="none" stroke="#000000" stroke-width="2"/>
+<polyline points="1434.4827586206898,663.7931034482758 1551.814230387329,978.0738313946313" fill="none" stroke="#000000" stroke-width="2"/>
+<rect x="260.0" y="321.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<rect x="1040.0" y="321.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="770,305.0 860.0,350 770,395.0 680.0,350" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="150" cy="140" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="380" cy="140" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="610" cy="140" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="115" cy="480" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="115" cy="610" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="180" cy="750" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="300" cy="880" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="520" cy="880" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="660" cy="750" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="690" cy="610" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="690" cy="480" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="915" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1150" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1390" cy="150" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1490" cy="295" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<rect x="1040.0" y="871.0" width="220" height="58" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1150" cy="1010" rx="95.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon points="1000,580.0 1090.0,625 1000,670.0 910.0,625" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<polygon points="1420,580.0 1525.0,625 1420,670.0 1315.0,625" fill="#FFFFFF" stroke="#000000" stroke-width="2"/>
+<ellipse cx="1560" cy="1000" rx="100.0" ry="22.0" fill="white" stroke="#000000" stroke-width="2"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="860,350 878.0,343.0 878.0,357.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="1..1" points="1000,580 993.0,562.0 1007.0,562.0" fill="#000000"/>
+<polygon class="relationship-arrow" data-cardinality="0..1" points="1420,580 1415.0,562.0 1425.0,562.0" fill="#000000"/>
+<text x="50" y="44" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-decoration="none" fill="#000000">View 2  Batches, reservations and pickup</text>
+<text x="50" y="77" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">One ER model in three views. Each reservation has one batch and claimant, with at most one pickup. Staff can confirm multiple pickups.</text>
+<text x="370" y="357.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">FoodBatch</text>
+<text x="1150" y="357.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">Reservation</text>
+<text x="770" y="356.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">ForBatch</text>
+<text x="535" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="990" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="150" y="145.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">batch_id</text>
+<text x="380" y="145.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">title</text>
+<text x="610" y="145.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">total_portions</text>
+<text x="115" y="485.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">unit_price</text>
+<text x="115" y="615.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">reference_price</text>
+<text x="180" y="755.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">published_at</text>
+<text x="300" y="885.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">pickup_start</text>
+<text x="520" y="885.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">pickup_end</text>
+<text x="660" y="755.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">safe_until</text>
+<text x="690" y="615.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">handling_notes</text>
+<text x="690" y="485.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">status</text>
+<text x="915" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">reservation_id</text>
+<text x="1150" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">quantity</text>
+<text x="1390" y="155.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">created_at</text>
+<text x="1490" y="300.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">status</text>
+<text x="1150" y="907.14" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="normal" text-decoration="none" fill="#000000">UserAccount</text>
+<text x="1150" y="1015.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="underline" fill="#000000">user_id</text>
+<text x="1000" y="631.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">Places</text>
+<text x="950" y="485" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">1..1</text>
+<text x="950" y="790" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="1420" y="631.12" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="normal" text-decoration="none" fill="#000000">ConfirmsPickup</text>
+<text x="1465" y="490" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..1</text>
+<text x="1465" y="805" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="normal" text-decoration="none" fill="#000000">0..*</text>
+<text x="1560" y="1005.44" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">collected_at</text>
+<text x="1048" y="737" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">claimant</text>
+<text x="1380" y="737" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="normal" text-decoration="none" fill="#000000">staff</text>
+<text x="50" y="990" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="normal" text-decoration="none" fill="#000000">D1/R3: Batch title and handling notes must contain non-whitespace text.</text>
+<text x="50" y="1080" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R3/R4: portions &gt; 0. published_at &lt;= pickup_start &lt; pickup_end &lt;= safe_until. cutoff = pickup_end. AUD prices have &lt;= 2 decimals.</text>
+<text x="50" y="1103" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R6/R8: Two portions per Sydney pickup-start day across providers. One reservation per claimant/batch, including cancelled.</text>
+<text x="50" y="1126" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R4/R8: Free price = 0, or 0 &lt; price &lt; reference_price. Count CONFIRMED, COLLECTED and NO_SHOW. Exclude CANCELLED.</text>
+<text x="50" y="1149" text-anchor="start" font-family="Arial,sans-serif" font-size="15.5" font-weight="normal" text-decoration="none" fill="#000000">R7/R9/R10: No overselling. Book OPEN published unexpired batches. Cancel before cutoff. Close due -&gt; NO_SHOW. Collect once in window.</text>
+<text x="50" y="1170" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="normal" text-decoration="none" fill="#000000">Campus Aei | Arrow: at most one | Thick line: mandatory | min..max: adjacent entity</text>
+</svg>

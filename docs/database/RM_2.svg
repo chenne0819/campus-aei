@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1273" viewBox="0 0 1800 1273"><rect width="100%" height="100%" fill="white"/><defs><marker id="head" markerWidth="12" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10" fill="white" stroke="black"/></marker></defs>
+<text x="50" y="50" font-family="Arial" font-size="30" font-weight="bold">Relational model 2 - Reservations and outcomes</text>
+<text x="50" y="85" font-family="Arial" font-size="19" font-weight="normal">Foreign-key arrows point from the referencing table to the referenced table. PK = primary key, UQ = unique, NN = not null.</text>
+<rect x="50" y="150" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M50,201 H550" stroke="black"/>
+<text x="66" y="184" font-family="Arial" font-size="24" font-weight="bold">user_account</text>
+<text x="66" y="230" font-family="Arial" font-size="18" font-weight="normal">user_id  BIGINT  [PK,NN]</text>
+<text x="66" y="261" font-family="Arial" font-size="18" font-weight="normal">email  TEXT  [UQ,NN]</text>
+<text x="66" y="292" font-family="Arial" font-size="18" font-weight="normal">display_name  TEXT  [NN]</text>
+<text x="66" y="323" font-family="Arial" font-size="18" font-weight="normal">can_claim  BOOLEAN  [NN]</text>
+<text x="66" y="354" font-family="Arial" font-size="18" font-weight="normal">account_status  TEXT  [NN]</text>
+<text x="66" y="385" font-family="Arial" font-size="18" font-weight="normal">login_name  NAME  [UQ]</text>
+<rect x="650" y="150" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M650,201 H1150" stroke="black"/>
+<text x="666" y="184" font-family="Arial" font-size="24" font-weight="bold">reservation</text>
+<text x="666" y="230" font-family="Arial" font-size="18" font-weight="normal">reservation_id  BIGINT  [PK,NN]</text>
+<text x="666" y="261" font-family="Arial" font-size="18" font-weight="normal">user_id  BIGINT  [FK,NN]</text>
+<text x="666" y="292" font-family="Arial" font-size="18" font-weight="normal">batch_id  BIGINT  [FK,NN]</text>
+<text x="666" y="323" font-family="Arial" font-size="18" font-weight="normal">quantity  INTEGER  [NN]</text>
+<text x="666" y="354" font-family="Arial" font-size="18" font-weight="normal">created_at  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="385" font-family="Arial" font-size="18" font-weight="normal">status  TEXT  [NN]</text>
+<rect x="1250" y="150" width="500" height="483" fill="white" stroke="black" stroke-width="2"/><path d="M1250,201 H1750" stroke="black"/>
+<text x="1266" y="184" font-family="Arial" font-size="24" font-weight="bold">food_batch</text>
+<text x="1266" y="230" font-family="Arial" font-size="18" font-weight="normal">batch_id  BIGINT  [PK,NN]</text>
+<text x="1266" y="261" font-family="Arial" font-size="18" font-weight="normal">source_id  BIGINT  [FK,NN]</text>
+<text x="1266" y="292" font-family="Arial" font-size="18" font-weight="normal">location_id  BIGINT  [FK,NN]</text>
+<text x="1266" y="323" font-family="Arial" font-size="18" font-weight="normal">title  TEXT  [NN]</text>
+<text x="1266" y="354" font-family="Arial" font-size="18" font-weight="normal">total_portions  INTEGER  [NN]</text>
+<text x="1266" y="385" font-family="Arial" font-size="18" font-weight="normal">unit_price  NUMERIC(10,2)  [NN]</text>
+<text x="1266" y="416" font-family="Arial" font-size="18" font-weight="normal">reference_price  NUMERIC(10,2)</text>
+<text x="1266" y="447" font-family="Arial" font-size="18" font-weight="normal">published_at  TIMESTAMPTZ  [NN]</text>
+<text x="1266" y="478" font-family="Arial" font-size="18" font-weight="normal">pickup_start  TIMESTAMPTZ  [NN]</text>
+<text x="1266" y="509" font-family="Arial" font-size="18" font-weight="normal">pickup_end  TIMESTAMPTZ  [NN]</text>
+<text x="1266" y="540" font-family="Arial" font-size="18" font-weight="normal">safe_until  TIMESTAMPTZ  [NN]</text>
+<text x="1266" y="571" font-family="Arial" font-size="18" font-weight="normal">handling_notes  TEXT  [NN]</text>
+<text x="1266" y="602" font-family="Arial" font-size="18" font-weight="normal">status  TEXT  [NN]</text>
+<rect x="50" y="650" width="500" height="173" fill="white" stroke="black" stroke-width="2"/><path d="M50,701 H550" stroke="black"/>
+<text x="66" y="684" font-family="Arial" font-size="24" font-weight="bold">pickup_record</text>
+<text x="66" y="730" font-family="Arial" font-size="18" font-weight="normal">reservation_id  BIGINT  [PK,FK,NN]</text>
+<text x="66" y="761" font-family="Arial" font-size="18" font-weight="normal">confirmed_by  BIGINT  [FK,NN]</text>
+<text x="66" y="792" font-family="Arial" font-size="18" font-weight="normal">collected_at  TIMESTAMPTZ  [NN]</text>
+<rect x="650" y="730" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M650,781 H1150" stroke="black"/>
+<text x="666" y="764" font-family="Arial" font-size="24" font-weight="bold">payment_record</text>
+<text x="666" y="810" font-family="Arial" font-size="18" font-weight="normal">payment_id  BIGINT  [PK,NN]</text>
+<text x="666" y="841" font-family="Arial" font-size="18" font-weight="normal">reservation_id  BIGINT  [FK,UQ,NN]</text>
+<text x="666" y="872" font-family="Arial" font-size="18" font-weight="normal">amount_paid  NUMERIC(20,2)  [NN]</text>
+<text x="666" y="903" font-family="Arial" font-size="18" font-weight="normal">payment_method  TEXT  [NN]</text>
+<text x="666" y="934" font-family="Arial" font-size="18" font-weight="normal">paid_at  TIMESTAMPTZ  [NN]</text>
+<text x="666" y="965" font-family="Arial" font-size="18" font-weight="normal">recorded_by  BIGINT  [FK,NN]</text>
+<rect x="1250" y="800" width="500" height="266" fill="white" stroke="black" stroke-width="2"/><path d="M1250,851 H1750" stroke="black"/>
+<text x="1266" y="834" font-family="Arial" font-size="24" font-weight="bold">batch_disposition</text>
+<text x="1266" y="880" font-family="Arial" font-size="18" font-weight="normal">disposition_id  BIGINT  [PK,NN]</text>
+<text x="1266" y="911" font-family="Arial" font-size="18" font-weight="normal">batch_id  BIGINT  [FK,NN]</text>
+<text x="1266" y="942" font-family="Arial" font-size="18" font-weight="normal">quantity  INTEGER  [NN]</text>
+<text x="1266" y="973" font-family="Arial" font-size="18" font-weight="normal">method  TEXT  [NN]</text>
+<text x="1266" y="1004" font-family="Arial" font-size="18" font-weight="normal">recorded_at  TIMESTAMPTZ  [NN]</text>
+<text x="1266" y="1035" font-family="Arial" font-size="18" font-weight="normal">recorded_by  BIGINT  [FK,NN]</text>
+<polyline points="650,265 590,265 550,265" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="1150,265 1200,265 1250,265" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="550,710 595,710 595,465 800,465 800,416" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="280,650 280,530 280,416" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="900,730 900,600 900,416" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="650,850 610,850 610,1100 25,1100 25,200 50,200" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="1520,800 1520,715 1520,633" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<polyline points="1250,975 1190,975 1190,1090 10,1090 10,170 50,170" fill="none" stroke="black" stroke-width="2" marker-end="url(#head)"/>
+<text x="50" y="1135" font-family="Arial" font-size="19" font-weight="normal">reservation also has UNIQUE(user_id, batch_id). payment_record.reservation_id is NOT NULL UNIQUE.</text>
+<text x="50" y="1165" font-family="Arial" font-size="19" font-weight="normal">pickup_record.reservation_id is both PK and FK. No stored stock or daily-quota totals duplicate reservation aggregates.</text>
+<text x="50" y="1195" font-family="Arial" font-size="19" font-weight="normal">Default FK deletion behaviour is NO ACTION. Historical rows are retained through status changes, not application deletes.</text>
+<text x="50" y="1240" font-family="Arial" font-size="17" font-weight="normal">Campus Aei | Shared user_account and food_batch boxes are repeated views of the same relations.</text>
+</svg>

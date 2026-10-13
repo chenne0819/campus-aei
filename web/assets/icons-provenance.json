@@ -1,0 +1,24 @@
+{
+  "library": "@tabler/icons",
+  "version": "3.49.0",
+  "source": "https://github.com/tabler/tabler-icons",
+  "license": "MIT",
+  "icons": [
+    "tools-kitchen-2",
+    "building-store",
+    "ticket",
+    "info-circle",
+    "briefcase",
+    "refresh",
+    "arrow-down",
+    "x",
+    "package",
+    "clipboard-check",
+    "plus",
+    "recycle",
+    "clock",
+    "calendar-event",
+    "heart-handshake"
+  ],
+  "method": "Only selected unmodified SVG geometry bundled in a local symbol sprite."
+}

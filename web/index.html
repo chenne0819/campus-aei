@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#263e32" />
+    <title>Campus Aei | Food shared on campus</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/ui.js" type="module"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="topbar">
+        <a class="wordmark" href="#food" aria-label="Campus Aei home"
+          >campus <span>aei</span></a
+        >
+        <nav id="main-nav" aria-label="Main navigation">
+          <button data-view="food" hidden>Find food</button
+          ><button data-view="places" hidden>Places & events</button
+          ><button data-view="bookings" hidden>My reservations</button
+          ><button data-view="guide">Collection guide</button
+          ><button data-view="provider" hidden>Provider workspace</button>
+        </nav>
+        <div class="account-tools">
+          <div class="identity">
+            <span class="identity-dot" aria-hidden="true"></span>
+            <div>
+              <strong id="identity-name">Connecting…</strong
+              ><small id="identity-role">Loading account access</small>
+            </div>
+          </div>
+          <details class="demo-switch">
+            <summary>Demo controls</summary>
+            <div class="demo-panel">
+              <label for="profile">Demonstration profile</label
+              ><select id="profile" disabled>
+                <option>Connecting…</option>
+              </select>
+              <p>
+                This local prototype uses synthetic accounts, food and payments.
+                Switching a profile demonstrates another account. It is not a
+                sign-in service.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="page-tools">
+        <button id="refresh" class="refresh">
+          Refresh <span data-icon="refresh"></span>
+        </button>
+      </div>
+      <div id="notice" role="status" aria-live="polite" hidden></div>
+      <section id="food" class="view" hidden>
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>Good food.<br />A little further.</h1>
+            <p>
+              Find surplus meals from campus outlets and events. Reserve a
+              portion, then pick it up during the collection window.
+            </p>
+            <a href="#food-list" class="browse-button"
+              >Browse food <span data-icon="arrow-down"></span
+            ></a>
+          </div>
+          <figure>
+            <img
+              src="/assets/shared-table.webp"
+              alt="Illustrative takeaway boxes with vegetables and grains on a café table"
+              width="1536"
+              height="1024"
+            />
+          </figure>
+        </div>
+        <div class="allowance-strip">
+          <div>
+            <p class="eyebrow">YOUR DAILY ALLOWANCE</p>
+            <strong id="quota-count">Checking…</strong>
+            <p id="quota-detail">Two portions shared across all providers.</p>
+          </div>
+          <div class="date-field">
+            <label for="quota-day">Pickup date · Sydney time</label
+            ><input type="date" id="quota-day" /><small
+              >Allowance follows the date pickup starts.</small
+            >
+          </div>
+        </div>
+        <div class="section-heading" id="food-list">
+          <div>
+            <h2>Available food <span id="offer-count"></span></h2>
+          </div>
+        </div>
+        <div class="filters">
+          <label class="search-field"
+            >Search food or provider<input
+              id="search"
+              type="search"
+              placeholder="Try a meal, event or café" /></label
+          ><label
+            >Offer type<select id="filter">
+              <option value="all">All offers</option>
+              <option value="free">Free</option>
+              <option value="paid">Discounted</option>
+              <option value="EVENT">From events</option>
+              <option value="OUTLET">From outlets</option>
+            </select></label
+          ><label
+            >Source<select id="source-filter">
+              <option value="all">All sources</option>
+            </select></label
+          ><button id="clear-filters" class="quiet">Clear filters</button>
+        </div>
+        <div id="offers" class="offers" aria-live="polite"></div>
+      </section>
+      <section id="places" class="view" hidden>
+        <div class="page-heading photo-banner places-banner">
+          <div class="heading-copy">
+            <h1>Places & events</h1>
+            <p>
+              Find food from participating campus outlets and one-off events.
+            </p>
+          </div>
+          <img
+            class="banner-photo"
+            src="/assets/preparation.webp"
+            alt=""
+            width="1536"
+            height="1024"
+            loading="lazy"
+          />
+        </div>
+        <div id="source-directory"></div>
+      </section>
+      <section id="bookings" class="view" hidden>
+        <div class="page-heading compact-heading">
+          <div class="heading-copy">
+            <h1>My reservations</h1>
+            <p>
+              Your pickup number, collection time and directions, all in one
+              place.
+            </p>
+          </div>
+        </div>
+        <div class="section-heading booking-toolbar">
+          <label
+            >Show reservations<select id="booking-filter">
+              <option value="all">All reservations</option>
+              <option value="CONFIRMED">Awaiting collection</option>
+              <option value="COLLECTED">Collected</option>
+              <option value="CANCELLED">Cancelled</option>
+              <option value="NO_SHOW">Missed collection</option>
+            </select></label
+          >
+        </div>
+        <div id="reservations"></div>
+      </section>
+      <section id="guide" class="view" hidden>
+        <div class="page-heading photo-banner guide-banner">
+          <div class="heading-copy">
+            <h1>Collection guide</h1>
+            <p>Reserve, collect and make the most of your food.</p>
+          </div>
+          <img
+            class="banner-photo"
+            src="/assets/collection.webp"
+            alt=""
+            width="1536"
+            height="1024"
+            loading="lazy"
+          />
+        </div>
+        <div class="guide-process">
+          <h2>From reservation to collection</h2>
+          <ol class="guide-steps">
+            <li>
+              <span class="guide-step-number">01</span
+              ><span class="guide-icon" data-icon="tools-kitchen-2"></span>
+              <h2>Choose your food</h2>
+              <p>
+                Eligible active accounts can reserve free or discounted portions
+                from outlets and events. Check the collection window, directions
+                and the provider’s handling notes before booking.
+              </p>
+            </li>
+            <li>
+              <span class="guide-step-number">02</span
+              ><span class="guide-icon" data-icon="heart-handshake"></span>
+              <h2>Share the allowance</h2>
+              <p>
+                You have two portions per Sydney pickup-start date, shared
+                across all providers. Reserved, collected and missed portions
+                count. Cancelled portions do not.
+              </p>
+            </li>
+            <li>
+              <span class="guide-step-number">03</span
+              ><span class="guide-icon" data-icon="clock"></span>
+              <h2>Collect in time</h2>
+              <p>
+                Show your pickup number during the offer’s collection window.
+                Discounted food is paid for on site, in the exact amount, by
+                cash or card. Free food has no payment.
+              </p>
+            </li>
+          </ol>
+        </div>
+        <div class="guide-details">
+          <div>
+            <h2>Plans change.<br />Food still matters.</h2>
+            <p>Check these details before you reserve.</p>
+          </div>
+          <div class="guide-faq">
+            <details>
+              <summary>
+                If plans change<span class="faq-toggle" aria-hidden="true"
+                  >+</span
+                >
+              </summary>
+              <p>
+                Cancel before pickup ends. You cannot book that same batch
+                again, even after cancelling. If you miss pickup, your portions
+                still count toward that day’s allowance.
+              </p>
+            </details>
+            <details>
+              <summary>
+                When an offer ends<span class="faq-toggle" aria-hidden="true"
+                  >+</span
+                >
+              </summary>
+              <p>
+                A provider can withdraw an open offer before its deadline.
+                Pending bookings are cancelled. After the deadline, the provider
+                closes it and records missed collections. Closed and withdrawn
+                offers cannot reopen.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Food information<span class="faq-toggle" aria-hidden="true"
+                  >+</span
+                >
+              </summary>
+              <p>
+                Providers supply handling instructions and the “safe until”
+                time. Read the actual offer and ask its provider about
+                ingredients and storage.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="provider" class="view" hidden>
+        <div class="page-heading compact-heading">
+          <div>
+            <h1 id="provider-title">Your food service</h1>
+            <p>
+              Manage your offers, confirm collections and account for remaining
+              food.
+            </p>
+            <span class="access-label" id="member-access"></span>
+          </div>
+        </div>
+        <nav class="workspace-nav" aria-label="Provider sections">
+          <button data-work="batches" aria-current="page">Batches</button
+          ><button data-work="collections">
+            Collections <span id="pending-count"></span></button
+          ><button data-work="publish">Publish offer</button
+          ><button data-work="outcomes">Food outcomes</button>
+        </nav>
+        <section id="work-batches" class="work-view">
+          <div class="section-heading">
+            <h2>Your batches</h2>
+            <label
+              >Batch status<select id="batch-filter">
+                <option value="all">All batches</option>
+                <option value="OPEN">Open</option>
+                <option value="CLOSED">Closed</option>
+                <option value="WITHDRAWN">Withdrawn</option>
+              </select></label
+            >
+          </div>
+
+          <div id="batches"></div>
+        </section>
+        <section id="work-collections" class="work-view" hidden>
+          <div class="section-heading">
+            <h2>Awaiting collection</h2>
+            <label
+              >Pickup number<input
+                id="collection-search"
+                type="search"
+                placeholder="Search reservation number"
+            /></label>
+          </div>
+
+          <div id="collections"></div>
+        </section>
+        <section id="work-publish" class="work-view" hidden>
+          <div class="form-intro">
+            <h2>Publish a food offer</h2>
+            <p>
+              Use a registered source and collection location. Once published,
+              the offer’s details cannot be edited.
+            </p>
+          </div>
+          <form id="publish-form" class="publish-form">
+            <fieldset>
+              <legend>
+                <span class="step-number">01</span> Food &amp; source
+              </legend>
+              <p class="form-section-note">
+                Choose where the food comes from and what is available.
+              </p>
+              <div class="form-grid">
+                <label
+                  >Source<select
+                    name="source"
+                    id="source"
+                    required
+                  ></select></label
+                ><label
+                  >Pickup location<select
+                    name="location"
+                    id="location"
+                    required
+                  ></select></label
+                ><label class="span2"
+                  >Offer title<input
+                    name="title"
+                    required
+                    maxlength="160"
+                    placeholder="Describe the food available" /></label
+                ><label
+                  >Total portions<input
+                    name="portions"
+                    type="number"
+                    min="1"
+                    step="1"
+                    required /></label
+                ><label
+                  >Offer pricing<select id="price-type">
+                    <option value="free">Free</option>
+                    <option value="paid">Discounted</option>
+                  </select></label
+                ><label id="price-label" hidden
+                  >Price per portion (AUD)<input
+                    name="price"
+                    id="price"
+                    inputmode="decimal"
+                    value="0"
+                    required
+                    readonly /></label
+                ><label id="reference-label" hidden
+                  >Usual price (AUD)<input
+                    name="reference"
+                    id="reference"
+                    inputmode="decimal"
+                    disabled
+                /></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>
+                <span class="step-number">02</span> Collection details
+              </legend>
+              <p class="small">
+                Enter times with a UTC offset, for example +11:00 for Sydney in
+                October. An event’s schedule is separate from its food
+                collection window.
+              </p>
+              <div class="form-grid">
+                <label
+                  >Pickup starts (with UTC offset)<input
+                    name="start"
+                    id="start"
+                    required /></label
+                ><label
+                  >Pickup ends (with UTC offset)<input
+                    name="end"
+                    id="end"
+                    required /></label
+                ><label
+                  >Safe until (with UTC offset)<input
+                    name="safe"
+                    id="safe"
+                    required /></label
+                ><label class="span2"
+                  >Handling and collection notes<textarea
+                    name="notes"
+                    rows="3"
+                    required
+                    placeholder="Include the provider’s handling and collection instructions"
+                  ></textarea>
+                </label>
+              </div>
+            </fieldset>
+            <div class="form-end">
+              <p class="small">
+                Pickup must start after publication, end after it starts, and
+                end no later than “safe until”.
+              </p>
+              <button type="submit">Publish offer</button>
+            </div>
+          </form>
+        </section>
+        <section id="work-outcomes" class="work-view" hidden>
+          <div class="form-intro">
+            <h2>Account for remaining food</h2>
+            <p>
+              Closed or withdrawn batches with portions still unaccounted for.
+              “Unknown” is a recorded destination, separate from portions not
+              yet recorded.
+            </p>
+          </div>
+          <div id="outcomes"></div>
+        </section>
+      </section>
+      <section id="unavailable" class="view" hidden>
+        <div class="page-heading">
+          <p class="eyebrow">ACCOUNT ACCESS</p>
+          <h1>This account is unavailable.</h1>
+          <p id="access-message">
+            An active mapped account is required. No private workspace data is
+            displayed.
+          </p>
+        </div>
+      </section>
+      <footer>
+        <div class="footer-brand">campus aei</div>
+        <p>Good food, carried forward.</p>
+        <span>Reserve thoughtfully.<br />Collect on time.</span>
+      </footer>
+    </main>
+    <dialog id="action-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <p class="eyebrow" id="dialog-kicker"></p>
+        <button id="dialog-close" class="icon-button" aria-label="Close dialog">
+          <span data-icon="x"></span>
+        </button>
+      </div>
+      <h2 id="dialog-title"></h2>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
