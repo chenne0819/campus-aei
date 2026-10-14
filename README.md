@@ -32,14 +32,21 @@ All bundled users, venues, food and payments are synthetic. This is an academic 
 | UI checks | Node.js and jsdom, used only during development |
 | Visual assets | Locally bundled WebP illustrations and selected Tabler SVG icons |
 
-```text
-frontend/ (browser) ──> backend/web_app.py ──> backend/app.py
-                                                   │
-CLI (backend.app) ──────────────────────────────────┘
-                                                   │
-                                  PostgreSQL functions and tables
-                                          database/01_schema.sql
+```mermaid
+flowchart TD
+    browser["Browser interface<br/>frontend/"]
+    server["HTTP server and API<br/>backend/web_app.py"]
+    cli["Command-line interface<br/>python -m backend.app"]
+    shared["Shared database operations<br/>backend/app.py"]
+    db[("PostgreSQL<br/>Functions, constraints and tables<br/>database/01_schema.sql")]
+
+    browser -->|HTTP requests| server
+    server --> shared
+    cli --> shared
+    shared -->|Psycopg: bound parameters and transactions| db
 ```
+
+The web server and CLI both use the database operations in `backend/app.py`. The CLI entry point is part of that same module. PostgreSQL enforces the business rules through the shared database API.
 
 The frontend contains static browser files. The backend serves them and handles API requests, while `database/` contains the PostgreSQL implementation. One Python process serves both the interface and API, so there is no separate frontend server or build step. Run the commands below from the repository root.
 
